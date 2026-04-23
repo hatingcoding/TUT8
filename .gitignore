@@ -1,0 +1,11 @@
+# Ignore myenvpy
+myenvpy
+
+# Ignore pycache
+__pycache__
+
+# Ignore .env
+.env
+
+# Ignore node_modules
+node_modules
